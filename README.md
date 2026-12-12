@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey there! 👋 I'm Lakhan Sharma
 
-<!--
-**LakhanCSE/LakhanCSE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-Year Computer Science Engineering Student at Sathyabama Institute of Science and Technology.
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer passionate about building real-world applications and solving problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interested in Software Development, Artificial Intelligence, Machine Learning, Data Science, and Cloud Computing.
+
+### 🛠️ Tech Stack
+- **Languages:** Python, JavaScript
+- **Frontend:** HTML, CSS, React
+- **Database:** MySQL
+- **Cloud:** AWS
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+### 🎯 Currently Focused On
+- Strengthening Data Structures & Algorithms.
+- Building practical software and AI/ML projects.
+- Exploring Cloud Computing and Full-Stack Development.
+- Learning new technologies and improving problem-solving skills.
+
+### 🏆 Certifications
+- AWS Certified Cloud Practitioner
+- NPTEL Programming in Java
+- Coding Ninjas – DSA in Python
+- NASSCOM Digital 101
+
+### 🤝 Let's Connect
+- LinkedIn: https://www.linkedin.com/in/lakhansharma22/
+- GitHub: https://github.com/LakhanCSE
+
+*"Building, Learning, and Growing — One Project at a Time."* 🚀
