@@ -7,12 +7,6 @@
 🚀 Interested in Software Development, Artificial Intelligence, Machine Learning, Data Science, and Cloud Computing.
 
 
-<p align="center">
-  <a href="https://lakhan-portfolio-pi.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit_My_Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit My Portfolio"/>
-  </a>
-</p>
-
 
 ### 🛠️ Tech Stack
 - **Languages:** Python, JavaScript
